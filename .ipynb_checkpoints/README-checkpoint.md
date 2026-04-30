@@ -1,4 +1,4 @@
-Code to reproduce the experiments in *High-Dimensional Private Linear Regression with Optimal Rates*
+Code to reproduce the experiments in *High-Dimensional Private Linear Regression with Optimal Rates* from https://arxiv.org/abs/2505.16329v2
 
 The file main_heatmaps.py is set to reproduce the hyper-parameter heatmaps in Figure 4. Run the script with
 
