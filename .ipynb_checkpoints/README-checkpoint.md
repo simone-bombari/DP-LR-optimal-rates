@@ -36,7 +36,7 @@ python main_real.py --i 0 --run_algorithm --california
 
 change the last argument in --mnist if you wish to use the mnist dataset as indicated in the paper. The script uses the file utils_real.py to load the data from existing .npz files. Use
 
-'''
+```
 import numpy as np
 from sklearn.datasets import fetch_california_housing
 
@@ -70,6 +70,6 @@ np.savez_compressed(
     X_test=X_test,
     y_test=y_test,
 )
-'''
+```
 
 to create such files.
